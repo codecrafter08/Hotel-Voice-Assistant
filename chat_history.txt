@@ -1,0 +1,1 @@
+{"role": "CHATBOT", "message": "Hi , how can i assist you? \n\nTo check room availability, please provide the check-in and check-out dates along with the number of rooms you require."}

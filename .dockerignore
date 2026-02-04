@@ -1,0 +1,8 @@
+.env
+__pycache__/
+logs/
+venv/
+.git
+*.md
+!README.md
+*.wav

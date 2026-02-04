@@ -1,0 +1,14 @@
+cohere
+openai
+pymongo
+python-dotenv
+requests
+groq
+pyaudio
+websockets
+sounddevice
+soundfile
+numpy
+pyautogui
+Pillow
+pyht

@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+logs/
+output.txt
+venv/
+.DS_Store
+*.wav
+tts_running.txt
+stop_playing.txt
